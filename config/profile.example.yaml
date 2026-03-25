@@ -1,0 +1,47 @@
+name: Your Name
+email: your@email.com
+phone: "050-1234567"
+linkedin: "https://linkedin.com/in/yourprofile"
+github: "https://github.com/yourusername"
+
+education:
+  university: Your University
+  degree: B.Sc. Software Engineering
+  year: 3rd year
+  gpa: 85
+  graduation_year: 2027
+
+seeking:
+  types:
+    - Student position
+    - Intern position
+  roles:
+    - Backend
+    - Full-Stack
+    - Systems
+    - DevOps
+
+skills:
+  strong:
+    - Python
+    - C++
+    - Backend Development
+  web:
+    - React.js
+    - Node.js
+    - Express
+  other:
+    - Linux
+    - Git
+    - Docker
+
+languages:
+  - language: Hebrew
+    level: Native
+  - language: English
+    level: Fluent
+
+military:
+  unit: Your Unit
+  role: Your Role
+  skills: [Linux, Networking]

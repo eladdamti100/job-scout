@@ -1,0 +1,10 @@
+click>=8.1
+flask>=3.0
+sqlalchemy>=2.0
+playwright>=1.40
+openai>=1.10
+twilio>=9.0
+apscheduler>=3.10
+loguru>=0.7
+python-dotenv>=1.0
+pyyaml>=6.0
